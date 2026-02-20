@@ -1,0 +1,98 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+venv*/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+venv*/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+nohup.out
+camera_output.log
+video_output.log
+gui_hybrid_output.log
+gui_output.log
+gui_video_output.log
+
+# Model and large binaries
+*.onnx
+*.pt
+*.pth
+best*.onnx
+best*.pt
+calibration_*.npy
+calibration_image_sample_data_20x128x128x3_float32.npy
+
+# Video and dataset files
+*.mp4
+*.avi
+*.mov
+*.mkv
+video*.mp4
+demo_output.mp4
+final_demo.mp4
+output_video*.mp4
+pothole_detection_output.avi
+
+# Project-specific folders / files
+.venv/
+ConfigDlg.dll
+nwdt/
+raspberry_pi_deployment/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Caches
+.cache/
+.pytest_cache/
+
+# Runs / experimentation outputs
+runs/
+outputs/
+results/
+
+# Temporary
+/tmp/
+*.pid
+
+# Environment files
+*.env.local
+.env.*

@@ -1,0 +1,13 @@
+# Pothole Detection GUI - Raspberry Pi 5
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+opencv-python==4.8.1.78
+numpy==1.24.3
+onnxruntime==1.17.0
+Pillow==10.0.0
+
+# For Raspberry Pi camera support (use picamera2 for Pi 5)
+# picamera2 is pre-installed on Raspberry Pi OS
+# But if needed, uncomment:
+# picamera2==0.3.12
